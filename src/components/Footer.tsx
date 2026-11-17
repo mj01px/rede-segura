@@ -19,6 +19,7 @@ export function Footer() {
           <div>
             <p className="footer__strong">Engenharia de Software · 8B Noturno · 2026</p>
             <p>Mauro Junior, Pablo de Souza e Matheus Henrique</p>
+            <p>Orientador: Prof. Lucas Santos da Silva</p>
           </div>
           <p className="footer__privacy">Este site não coleta nenhum dado seu.</p>
         </div>
